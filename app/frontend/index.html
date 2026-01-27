@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="./src/index.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Università degli studi di Napoli Federico II</title> 
+</head>
+<body>
+    <div id="root_upper"></div>
+    <script type="module" src="/src/index_upper.tsx"></script>        
+    <div class="container">
+        <div class="left-column">
+            <!-- inserimento Sofia -->
+            <div id="center-text"></div>            
+        </div>
+        <div class="right-column">
+            <div id="root_lower"></div> <!-- aggiunto class invece di id -->
+            <script type="module" src="/src/index_lower.tsx"></script>
+        </div>
+    </div>
+
+    <div id="audio-container"></div>
+
+    <section id="loading-screen">
+        <div id="loader"></div>
+        <div class="waiting-text"></div>
+    </section>
+
+    <!-- Popup e overlay -->
+    <div id="feedback-popup-overlay"></div>
+    <div id="feedback-popup">
+        <p>Aiutaci a migliorare</p>
+        <button id="yes-button">Si</button>
+        <button id="not-now-button">Non ora</button>
+    </div>
+
+    <!-- Chiave e Url per utilizzo api del sintetizzatore vocale -->
+    <script src="https://code.responsivevoice.org/responsivevoice.js?key=jhjNKrgz"></script>
+    <script src='https://code.responsivevoice.org/responsivevoice.js'></script>
+
+</body>
+</html>
+
+
+
+
+<!-- <!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Università degli studi di Napoli Federico II</title>
+    <style>
+        /* Stili per l'immagine di background del body e html */
+        html{
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            background-image: url('/src/assets/background.png'); /* Imposta l'immagine di background */
+            background-size: cover; /* L'immagine coprirà l'intero sfondo */
+            background-position: center; /* Centra l'immagine */
+            background-repeat: no-repeat; /* Evita che l'immagine si ripeta */
+        }
+
+        /* Stili per il super-root */
+        #super-root {
+            width: 100%;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Stili per la divisione in colonne */
+        .container {
+            display: flex;
+            width: 100%;
+            flex: 1; /* Espandi il contenitore per occupare tutto lo spazio disponibile */
+        }
+
+        .left-column {
+            width: 15%;
+            order: 1; /* Metti la colonna di sinistra prima */
+            background-color: transparent;
+        }
+
+        .right-column {
+            width: 85%;
+            order: 2; /* Metti la colonna di destra dopo */
+            background-color: transparent; /* Rendi la colonna trasparente */
+        }
+
+        /* Stili per il root_upper */
+        #root_upper {
+            width: 100%;
+            flex-shrink: 0; /* Impedisce all'header di ridursi */
+        }
+    </style>  
+</head>
+<body>
+    <div id="super-root">
+        <div id="root_upper"></div>
+        <script type="module" src="/src/index_upper.tsx"></script>        
+        <div class="container">
+            <div class="left-column">
+                <!- inserimento pezzi sofia -->
+                <!--
+                <div id="center-text"></div>                
+            </div>
+            <div class="right-column">
+                <div id="root_lower"></div>
+                <script type="module" src="/src/index_lower.tsx"></script>
+            </div>
+        </div>
+
+        <div id="audio-container"></div>
+
+        <section id="loading-screen">
+            <div id="loader"></div>
+            <div class="waiting-text"></div>
+        </section>
+    </div>
+</body>
+</html> -->

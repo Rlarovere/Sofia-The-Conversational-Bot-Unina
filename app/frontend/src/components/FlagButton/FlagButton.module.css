@@ -1,0 +1,113 @@
+.container {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    height: 30px;
+    width: 40px;
+}
+
+/* Flag button */
+
+.flag-button {
+    display: flex;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    height: 30px;
+    width: 40px;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+.flag-button:hover {
+    background-color: #0056b3;
+}
+
+/* Stili per il popup della bandiera */
+/* #flag-popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    z-index: 1000;
+}
+
+#flag-popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+#flag-popup button {
+    padding: 10px 20px;
+    margin: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#flag-popup button:hover {
+    background-color: #0056b3;
+} */
+
+/* Invece di ID usa classi */
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    z-index: 1000;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+/* Il resto puoi lasciarlo uguale */
+.popup button {
+    padding: 10px 20px;
+    margin: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.popup button:hover {
+    background-color: #0056b3;
+}
+
+.ENFlag {
+    height: 30px;
+    width: 40px;
+    border-radius: 5px;
+    border: thick;
+    outline: solid 1.5px #23cde4;
+    border-radius: 5px;
+}
